@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Units Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+        <h1>Unit Converter</h1>
+        <label for="number">Enter the value:</label>
+        <input type="number" id="inputValue" value="1">
+        <br/>
+        <div class="units">
+            <div class="unitFrom">
+                <label for="unitFrom">From:</label>
+                <select name="unitFrom" id="unitFrom">
+                    <option value="m">m</option>
+                    <option value="km">Km</option>
+                    <option value="cm">cm</option>
+                </select>
+            </div>
+            <div class="unitTo">
+                <label for="unitTo">To:</label>
+                <select name="unitTo" id="unitTo">
+                    <option value="m">m</option>
+                    <option value="km">Km</option>
+                    <option value="cm">cm</option>
+                </select>
+            </div>
+        </div>
+        <button onclick="convert()">Convert</button>
+        <div class="result"></div>
+    
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
